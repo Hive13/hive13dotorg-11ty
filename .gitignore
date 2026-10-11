@@ -1,0 +1,8 @@
+# Build target
+_site/**
+
+# Node.js modules
+node_modules/**
+
+# This one's for you, Mac users
+.DS_Store
