@@ -1,0 +1,28 @@
+{% extends 'layouts/base.njk' %}
+{% block carousel %}{% endblock %}
+{% block main %}
+          <div class="row border-top border-secondary-subtle">
+            <div class="col gx-0">
+              <!-- Post content -->
+              <div class="card">
+                <div class="card-header bg-hive ff-exo-2">
+                  <span class="h3">{{ title }}</span><br>
+                  <span>by {{ author }} on {{ date | readableDate }}
+                </div>
+                <img class="card-img" src="{{ image.src }}" alt="{{ image.alt }}">
+                <div class="card-body">
+                  <p class="card-text">
+                    {{ content | safe }}
+                  </p>
+                </div>
+                <div class="card-footer">
+                  <span style="font-size: 0.8rem;">Tags:</span>
+                  <span class="badge text-body bg-hive">tuesday-talks</span>
+                  <span class="badge text-body bg-hive">sewing</span>
+                  <span class="badge text-body bg-hive">cosplay</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+{% endblock %}

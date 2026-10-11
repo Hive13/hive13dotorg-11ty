@@ -1,0 +1,11 @@
+{% extends 'layouts/base.njk' %}
+{% block main %}
+          <div class="row">
+            <div class="col-md-8 gx-0">
+              <!-- Base content -->
+              {{content | safe}}
+            </div>
+
+            {% include 'components/sidebar.njk' %}
+          </div>
+{% endblock %}

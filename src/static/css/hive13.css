@@ -1,0 +1,19 @@
+/* Custom CSS Classes */
+
+.bg-hive {
+  background-color: #fcda00;
+}
+
+.carousel-size {
+  height: 40vh;
+  min-height: 10em;
+  max-height: 20em;
+}
+
+.ff-open-sans {
+  font-family: 'Open Sans', var(--bs-font-sans-serif);
+}
+
+.ff-exo-2 {
+  font-family: 'Exo 2', var(--bs-font-sans-serif);
+}

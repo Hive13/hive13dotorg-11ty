@@ -1,0 +1,55 @@
+---
+eleventyComputed:
+  title: "{% if pagination.pageNumber > 0 %}Page {{ pagination.pageNumber + 1 }}{% else %}{% endif %}"
+permalink: /{% if pagination.pageNumber > 0 %}page-{{ pagination.pageNumber + 1 }}/{% endif %}
+pagination:
+  data: collections.post
+  size: 6
+  alias: posts
+  reverse: true
+layout: layouts/home.njk
+---
+
+<div class="row-cols-1">
+  <!-- Posts Loop -->
+  {%- for post in posts %}
+  <div class="col mb-2">
+    <div class="card">
+      <div class="card-header bg-hive ff-exo-2">
+        <span class="h3">{{ post.data.title }}</span><br>
+        <span>
+          by {{ post.data.author }} on {{ post.date | readableDate }}
+        </span>
+      </div>
+      {% if post.data.image %}<img class="card-img" src="{{ post.data.image.src }}" alt="{{ post.data.image.alt }}">{% endif %}
+      <div class="card-body">
+        {% if post.page.excerpt %}
+        {{ post.page.excerpt }}
+        {% else %}
+        {{ post.content | safe }}
+        {% endif %}
+      </div>
+      <div class="card-footer">
+        <div class="row justify-content-between">
+          <div class="col text-start">
+            {% if not hideTagsList %}
+              <span style="font-size: 0.8rem;">Tags:</span>
+              {% for tag in post.data.tags %}
+                {% if tag != 'post' %}
+                  <a class="badge text-body bg-hive text-decoration-none" href="{{ '/tags/' | url }}{{ tag | slug }}">{{ tag }}</a>
+                {% endif %}
+              {% endfor %}
+            {% endif %}
+          </div>
+          <div class="col text-end">
+            <a class="icon-link icon-link-hover link-secondary" href="{{ post.url | url }}">
+              Permalink <i class="bi bi-chevron-double-right mb-2" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  {%- endfor %}
+  <!-- End Posts Loop -->
+</div>

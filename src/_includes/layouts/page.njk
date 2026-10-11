@@ -1,0 +1,21 @@
+{% extends 'layouts/base.njk' %}
+{% block carousel %}{% endblock %}
+{% block main %}
+          <div class="row border-top border-secondary-subtle">
+          
+            <div class="col gx-0">
+              <!-- Page content -->
+              <div class="card">
+                <div class="card-header bg-hive ff-exo-2">
+                  <span class="h3">{{ title }}</span><br>
+                </div>
+                <div class="card-body">
+                  <p class="card-text">
+                    {{ content | safe }}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+{% endblock %}

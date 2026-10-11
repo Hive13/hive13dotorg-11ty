@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="{{ site.meta.lang }}">
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Page Title -->
+    <title>{% if title %}{{ title }} | {{ site.meta.title }}{% else %}{{ site.meta.title }}{% endif %}</title>
+
+    <!-- Page Description -->
+    <meta name="description" content="{% if description %}{{ description }}{% else %}{{ site.meta.description }}{% endif %}">
+
+    <!-- Bootstrap CSS -->
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons CSS -->
+    <link href="/static/css/bootstrap-icons.min.css" rel="stylesheet" integrity="sha384-upb5R47lJzRojc0p15jpuEgiKWwo6AocXCyagDTZpFocKG6wpG2NbczGixY8S0bG" crossorigin="anonymous">
+
+    <!-- Extra Fonts -->
+    <link href="/static/css/font.open-sans.css" rel="stylesheet" integrity="sha384-tVYKQ8F6ck1y6amKQ0y/sdwxE2CUgMLQ41imgV7fNwTv/CJTlzbZvfCFqpwqsERf" crossorigin="anonymous">
+    <link href="/static/css/font.exo-2.css" rel="stylesheet" integrity="sha384-q9u6oLOvbmyZTJLWP4RSDuFvCC2PExBBaMM95oO3WLAKC6BG1qpEnuVwf1CKjKkH" crossorigin="anonymous">
+
+    <!-- Hive13 CSS -->
+    <link href="/static/css/hive13.css" rel="stylesheet" integrity="sha384-XC68yZ5oYgJIjaRXFBQZus4FoOA9tpzMp6PMZIgXvE5+tI+UqjGUBsvlPTFIhFtm" crossorigin="anonymous">
+
+    <!-- Custom Header Content -->
+    {% block customheader %}
+    {% endblock %}
+
+  </head>
+  <body class="bg-warning-subtle ff-open-sans">
+
+    <div class="container-lg bg-light shadow">
+
+      {% include 'components/navbar.njk' %}
+
+      <main>
+
+        {% block carousel %}
+        {% include 'components/carousel.njk' %}
+        {% endblock %}
+
+        <!-- Main Content Container -->
+        <div class="container mt-2">
+
+          <!-- This main content block will be used in every layout template that extends this one -->
+          {% block main %}
+          {% endblock %}
+
+        </div>
+
+      </main>
+
+      {% include 'components/footer.njk' %}
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="/static/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  </body>
+</html>
