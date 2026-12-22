@@ -2,6 +2,7 @@
   "__posts.json.comment": "Data in this file is applied to every template found in this folder",
   
   "layout": "layouts/post.njk",
+  "author": "Hive13",
   "permalink": "post/{{ title | slugify }}/",
   "tags": [
     "post"
