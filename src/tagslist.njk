@@ -1,0 +1,25 @@
+---
+title: List of all tags
+layout: layouts/home.njk
+permalink: /tags/
+---
+
+<div class="container-fluid">
+
+  <h1 class="ff-exo-2">All Tags</h1>
+
+  <div class="row row-cols-1 row-cols-md-2 g-4">
+    {% for tag in collections.tagList %}
+    <div class="col col-md-6 mb-3">
+      <div class="card h-100 text-center">
+        <div class="card-body">
+          <h2 class="card-title ff-exo-2"><a href="{{ '/tags/' | url }}{{ tag.tagName | slug }}">{{ tag.tagName }}</a></h2>
+        </div>
+        <div class="card-footer text-body-secondary">
+          {{ tag.tagCount }} Post{% if tag.tagCount > 1 %}s{% endif %}
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
