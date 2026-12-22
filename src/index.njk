@@ -1,6 +1,6 @@
 ---
 eleventyComputed:
-  title: "{% if pagination.pageNumber > 0 %}Page {{ pagination.pageNumber + 1 }}{% else %}{% endif %}"
+  title: "{% if pagination.pageNumber > 0 %} - Page {{ pagination.pageNumber + 1 }}{% else %}{% endif %}"
 permalink: /{% if pagination.pageNumber > 0 %}page-{{ pagination.pageNumber + 1 }}/{% endif %}
 pagination:
   data: collections.post
@@ -10,6 +10,7 @@ pagination:
 layout: layouts/home.njk
 ---
 
+{% if pagination.pageNumber > 0 %}<h1 class="ff-exo-2">Posts - Page {{ pagination.pageNumber + 1 }}</h1>{% else %}{% endif %}
 <div class="row-cols-1">
   <!-- Posts Loop -->
   {%- for post in posts %}
@@ -52,4 +53,17 @@ layout: layouts/home.njk
   </div>
   {%- endfor %}
   <!-- End Posts Loop -->
+</div>
+
+<div class="row justify-content-between g-4">
+  <div class="col text-start">
+  {% if pagination.previous %}
+    <a class="btn bg-hive btn-outline-secondary" href="{{ pagination.href.previous | url }}">&larr; Newer Posts</a>
+  {% endif %}
+  </div>
+  <div class="col text-end">
+  {% if pagination.next %}
+    <a class="btn bg-hive btn-outline-secondary" href="{{ pagination.href.next | url }}">Older Posts &rarr;</a>
+  {% endif %}
+  </div>
 </div>
