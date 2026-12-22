@@ -17,9 +17,11 @@
                 </div>
                 <div class="card-footer">
                   <span style="font-size: 0.8rem;">Tags:</span>
-                  <span class="badge text-body bg-hive">tuesday-talks</span>
-                  <span class="badge text-body bg-hive">sewing</span>
-                  <span class="badge text-body bg-hive">cosplay</span>
+                  {% for tag in tags %}
+                    {% if tag != 'post' %}
+                      <a class="badge text-body bg-hive text-decoration-none" href="{{ '/tags/' | url }}{{ tag | slug }}">{{ tag }}</a>
+                    {% endif %}
+                  {% endfor %}
                 </div>
               </div>
             </div>
