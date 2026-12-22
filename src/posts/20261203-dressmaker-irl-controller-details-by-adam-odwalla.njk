@@ -1,0 +1,11 @@
+---
+title: "Dressmaker IRL Controller Details by Adam/Odwalla"
+author: "Hive13"
+date: 2026-12-03T19:00:10Z
+permalink: "dressmaker-irl-controller-details-by-adam-odwalla/"
+image:
+  src: /static/img/post/2026/12/IMG_20261007_143647094--1-.jpg
+  alt: "Post feature image. This post was imported from a previous CMS; bug outreach@hive13.org to get a better description added."
+---
+
+<p>The controller was a request from my Fiancée and her mother who are absolutely obsessed with the game but a little frustrated with the controls.<br>Imagining something that abstracts the sensation of sewing was the goal and this prototype was largely assembled from scraps of a recent project.<br><br>The spinning platter to control the orientation of the fabric is built around a magnetic encoder that finely tracks the rotation and maps it to a compound action of holding down the left mouse button and moving the mouse in a circular motion.<br>For the foot pedal, I tracked the amount of time required to take the sewing machine's feed speed from 0-100% (almost perfectly 1 second) and then divided the 1000ms across the range that the pedal covered. So for each 1/1000th the pedal is pressed a W input of 1ms is fired and any value over 0 forces the space bar to be held. As the pedal is released the S key fires 1ms inputs in a similar fashion to reverse the speed.<br><br>The off the shelf pedal, AS5600 magnetic encoder, and RP2040-Zero make this an incredibly affordable project to assemble.</p><p>Follow along with Adam's projects and build your own <a href="https://github.com/Odwalla-J" rel="noreferrer">here!</a></p>
