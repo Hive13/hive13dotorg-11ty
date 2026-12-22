@@ -1,10 +1,10 @@
 ---
 title: "Tuesday Talk Announcement: ButDragonsTho Cosplay"
 author: Konstantinos
-date: 2026-06-04T16:00:00Z
+date: 2026-06-04T16:00:50Z
 permalink: "tuesday-talk-butdragonstho/"
 image:
-  src: /static/img/news/butdragonsthonextweek.png
+  src: /static/img/post/2026/06/butdragonsthonextweek.png
   alt: "Promotional image of the artist"
 tags:
   - tuesday-talk

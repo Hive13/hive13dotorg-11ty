@@ -1,10 +1,10 @@
 ---
 title: "The Distro Store - All Levels Linux Meetup"
 author: Konstantinos
-date: 2026-05-27T00:00:00Z
+date: 2026-05-27T00:00:46Z
 permalink: "the-distro-store-all-levels-linux-meetup/"
 image:
-  src: /static/img/news/distrostorepromo.png
+  src: /static/img/post/2026/05/distrostorepromo.png
   alt: "Promotional image for The Distro Store Linux meetup"
 tags:
   - event

@@ -1,10 +1,10 @@
 ---
 title: "Ham13: Hive13 at Hamvention 2026"
 author: Konstantinos
-date: 2026-05-23T17:00:00Z
+date: 2026-05-23T17:00:27Z
 permalink: "ham13-hive13-at-hamvention-2026/"
 image:
-  src: /static/img/news/ham13_2026.png
+  src: /static/img/post/2026/05/ham13_2026.png
   alt: "Photo of a person holding a Meshtastic node displaying the Hamvention firmware logo"
 tags:
   - ham-radio
