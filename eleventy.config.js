@@ -2,7 +2,7 @@
 const { DateTime } = require('luxon');
 
 // Eleventy RSS plugin
-const rssPlugin = require('@11ty/eleventy-plugin-rss').default;
+const { rssPlugin } = require("@11ty/eleventy-plugin-rss");
 
 // Markdown - link attribute plugin
 const markdownLinkAttr = require('markdown-it-link-attributes');
@@ -11,7 +11,7 @@ module.exports = async function(eleventyConfig) {
 
   // Add RSS plugin
   eleventyConfig.addPlugin(rssPlugin);
-
+  
   // Use 'src' as input directory
   eleventyConfig.setInputDirectory("src");
   
